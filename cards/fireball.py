@@ -1,2 +1,2 @@
 def effect():
-    return "Hace 3 de daño"
+    return "Hace 3 de daño y quema"

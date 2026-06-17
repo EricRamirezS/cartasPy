@@ -11,3 +11,5 @@ elif opcion == 2:
     print(icebolt.effect())
 else:
     print("Carta desconocida")
+
+print("FIN")

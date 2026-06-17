@@ -5,7 +5,6 @@ opcion = int(input("""Seleccione la carta a jugar:
       2- icebolt
       """))
 
-# Verificando carta
 if opcion == 1:
     print(fireball.effect())
 elif opcion == 2:
